@@ -1,6 +1,6 @@
 # Gradle 핵심 개념
 
-* Part 1. Gradle Overview
+* [Part 1](https://github.com/vljh246v/TIL-NEW/wiki/Gradle-Overview). Gradle Overview
 * Part 2. Gradle’s Wrapper
 * Part 3. Gradle’s Command Line Interface
 * Part 4. Settings File
